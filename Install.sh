@@ -7,8 +7,8 @@ c() { printf "%b%s%b" "$1" "$2" "$N"; }
 clear
 c "$B$BOLD" "  ============================================\n"
 c "$W$BOLD" "   1337Scanner + 1337Assessor - Unix Installer\n"
-c "$B"      "   Telegram: https://t.me/alktebh\n"
-c "$W"      "   Credits: A8FitHaCkEr & KTEBH WARRIORS\n"
+c "$B"      "   Telegram: Has been deleted;) \n"
+c "$W"      "   Credits: S4ud!Ha4k3r & Saudi-Root\n"
 c "$B$BOLD" "  ============================================\n\n"
 
 if command -v python3 >/dev/null 2>&1; then PY=python3
@@ -65,7 +65,7 @@ while true; do
            [ "$ok" = "YES" ] && { clear; $PY 1337assessor.py || true; } || c "$W" "[*] Aborted.\n" ;;
         3) clear; [ -f README.md ] && ${PAGER:-less} README.md || c "$W" "[!] missing.\n" ;;
         5) $PY -m pip install --upgrade --force-reinstall requests rich beautifulsoup4 urllib3 colorama; c "$W" "[+] Done.\n" ;;
-        6) [ -f targets.txt ] || echo "example.com" > targets.txt; ${EDITOR:-nano} targets.txt || true ;;
+        6) [ -f targets.txt ] || echo "ana3mk.com" > targets.txt; ${EDITOR:-nano} targets.txt || true ;;
         q|Q) echo; c "$W" "[*] Goodbye.\n"; exit 0 ;;
         *) c "$W" "[!] Invalid choice.\n" ;;
     esac
