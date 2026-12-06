@@ -29,7 +29,7 @@ if errorlevel 1 (
 
 python -c "import requests, rich, bs4, urllib3, colorama; print('[+] OK')"
 echo.
-start "" "https://t.me/alktebh"
+start "" "https://github.com/S4udiHa4k3r"
 echo [+] Done. Run: python 1337scanner.py  OR  python 1337assessor.py
 start notepad README.md
 echo.
