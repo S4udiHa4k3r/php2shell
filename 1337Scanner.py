@@ -1,5 +1,5 @@
-# https://t.me/alktebh
-# Coded By A8FitHaCkEr & 1337-TE4M , KTEBH WARRIORS.
+# Coded By S4ud!Ha4k3r#1337 & Saudi-Root.
+# https://github.com/S4udiHa4k3r
 import sys
 import re
 import ssl
@@ -47,8 +47,8 @@ LOGO = r"""
 
 BANNER = (
     f"{c(LOGO, 'blue', 'bold')}"
-    f"{c('  telegram:', 'blue')} {c('https://t.me/alktebh', 'white')}   "
-    f"{c('credits:', 'blue')} {c('A8FitHaCkEr & KTEBH WARRIORS', 'white')}\n"
+    f"{c('  Github:', 'blue')} {c('https://github.com/S4udiHa4k3r', 'white')}   "
+    f"{c('credits:', 'blue')} {c('S4ud!Ha4k3r & Saudi-Root', 'white')}\n"
 )
 
 FIXED = {
@@ -128,9 +128,8 @@ def check_headers(session, url):
         findings.append(("WARN", "expose_php is enabled — the version is disclosed to attackers. Consider disabling it."))
 
     return r, findings, r.status_code
-# https://t.me/alktebh
-# Coded By A8FitHaCkEr & 1337-TE4M , KTEBH WARRIORS.
-
+# Coded By S4ud!Ha4k3r#1337 & Saudi-Root.
+# https://github.com/S4udiHa4k3r
 
 def check_tls(host, port=443):
     ctx = ssl.create_default_context()
@@ -203,8 +202,8 @@ def _status_color(status):
     if status == "VULNERABLE":
         return "blue", "bold"
     return "white", "bold"
-# https://t.me/alktebh
-# Coded By A8FitHaCkEr & 1337-TE4M , KTEBH WARRIORS.
+# Coded By S4ud!Ha4k3r#1337 & Saudi-Root.
+# https://github.com/S4udiHa4k3r
 
 
 def print_result(idx, total, r):
