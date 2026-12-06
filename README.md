@@ -224,7 +224,5 @@ Using these tools against any system without prior written authorization is ille
 
 ## Credits
 
-- Repository: https://github.com/KtebhTeam/php2shell
-- Telegram: https://t.me/alktebh
-- A8FitHaCkEr
-- KTEBH WARRIORS TEAM · 1337-TE4M
+- S4ud!-Ha4k3r.
+- Saudi-Root.
