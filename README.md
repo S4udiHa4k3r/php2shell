@@ -2,7 +2,7 @@
 
 An educational and defensive security toolkit for authorized vulnerability assessment and PHP version verification. This project combines a non-invasive scanner with an application-level upload handler analyzer for testing system resilience.
 
-- Repository: https://github.com/KtebhTeam/php2shell
+- Repository: https://github.com/S4udiHa4k3r/php2shell
 - Telegram: https://t.me/alktebh
 - Credits: S4udiHa4k3r · SAUDI ROOT · 1337-TE3M
 - License: Educational and Authorized Testing Only
