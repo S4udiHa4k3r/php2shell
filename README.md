@@ -4,7 +4,7 @@ An educational and defensive security toolkit for authorized vulnerability asses
 
 - Repository: https://github.com/KtebhTeam/php2shell
 - Telegram: https://t.me/alktebh
-- Credits: A8FitHaCkEr · KTEBH WARRIORS TEAM · 1337-TE4M
+- Credits: S4udiHa4k3r · SAUDI ROOT · 1337-TE3M
 - License: Educational and Authorized Testing Only
 
 ---
